@@ -126,7 +126,7 @@ Purchased credits **never expire**, and failed renders are **refunded automatica
 - 💲 **Pricing**: [pixmako.com/pricing](https://pixmako.com/pricing)
 - 📚 **Guides**: [pixmako.com/guides](https://pixmako.com/guides)
 - ⚖️ **Emma AI Alternative**: [pixmako.com/emma-ai-alternative](https://pixmako.com/emma-ai-alternative)
-- ✉️ **Support**: [mayalongnb@gmail.com](mailto:mayalongnb@gmail.com)
+- ✉️ **Support**: [support@pixmako.com](mailto:support@pixmako.com)
 
 ---
 
